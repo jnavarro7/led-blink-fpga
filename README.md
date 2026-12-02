@@ -7,6 +7,7 @@ Demonstrates basic FPGA development with SiPEED Tang Nano kit using Verilog and 
 ## Project Overview
 
 This project shows fundamental FPGA concepts:
+
 - Clock generation from input clock
 - Counting up to a sequence
 - Multiplexed LED control output
@@ -46,15 +47,6 @@ python program_tang.py --file tang.nsf
 - **Fusion Mode**: Enabled for optimization
 - **Reset Timing**: 1ms delay before operation
 
-## Project Files
-
-| File | Purpose |
-|------|---------|
-| `design.v` | Verilog source code |
-| `tang.nsf` | FPGA bitstream |
-| `gen_bitstream.py` | Bitstream generation script |
-| `program_tang.py` | Programming utility |
-
 ## Development Workflow
 
 1. Modify `design.v` as needed
@@ -89,6 +81,5 @@ python program_tang.py -f tang.nsf
 
 ## License
 
-MIT License - Free for personal and educational use.
-
+MIT License — Free for personal and educational use.  
 © 2024 SiPEED Development Team
